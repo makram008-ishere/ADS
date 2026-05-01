@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amour de Soi — Résultats</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.4/css/all.min.css" integrity="sha512-aiP9wXH4JH3cJhffyG9FuqYcC9SV2vXL2fXN+g0gDkZ2F/ozdsCq4X7E4Cp3z2kGaUM0UzQ4I0NLC9CqXjI3Yg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="results-body">
+  <div class="results-shell">
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loading-glass">
+        <div class="loading-ring"></div>
+        <p>Préparation de ton bilan</p>
+      </div>
+    </div>
+
+    <header class="results-header">
+      <a href="index.html" class="nav-back"><i class="fa-solid fa-chevron-left"></i> Nouveau calcul</a>
+      <div class="header-copy">
+        <span class="eyebrow">Amour de Soi</span>
+        <h1>Ton bilan bien-être</h1>
+      </div>
+    </header>
+
+    <section class="result-card" id="resultCard">
+      <div class="result-top">
+        <div class="result-tag">Résultat personnalisé</div>
+        <div class="result-number-wrap">
+          <span class="result-label">IMC</span>
+          <strong class="result-number" id="bmiValue">--</strong>
+        </div>
+      </div>
+
+      <div class="result-details">
+        <span class="category-pill" id="bmiCategory">--</span>
+        <p class="result-message" id="bmiMessage">--</p>
+      </div>
+
+      <div class="progress-block">
+        <div class="progress-meta">
+          <span>Ton parcours</span>
+          <strong id="progressText">--</strong>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <span>Calories</span>
+          <strong id="caloriesValue">--</strong>
+        </article>
+        <article class="stat-card">
+          <span>Repas</span>
+          <strong id="mealsValue">--</strong>
+        </article>
+        <article class="stat-card">
+          <span>Objectif</span>
+          <strong id="goalValue">--</strong>
+        </article>
+        <article class="stat-card">
+          <span>Âge</span>
+          <strong id="ageValue">--</strong>
+        </article>
+        <article class="stat-card">
+          <span>Poids</span>
+          <strong id="weightValue">--</strong>
+        </article>
+        <article class="stat-card">
+          <span>Taille</span>
+          <strong id="heightValue">--</strong>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <script src="results.js"></script>
+</body>
+</html>

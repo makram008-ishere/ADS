@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amour de Soi — Profil Bien-être</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.4/css/all.min.css" integrity="sha512-aiP9wXH4JH3cJhffyG9FuqYcC9SV2vXL2fXN+g0gDkZ2F/ozdsCq4X7E4Cp3z2kGaUM0UzQ4I0NLC9CqXjI3Yg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="hero-panel">
+      <div class="brand-pill">Amour de Soi</div>
+      <div class="hero-copy">
+        <p class="eyebrow">Rituel Bien-être</p>
+        <h1>Découvre ton équilibre en douceur</h1>
+        <p class="hero-text">Un diagnostic sincère, apaisant et inspirant pour composer ton quotidien avec bienveillance.</p>
+      </div>
+    </div>
+
+    <main class="glass-card">
+      <div class="form-intro">
+        <span class="tag">Questionnaire</span>
+        <h2>Ton profil bien-être</h2>
+        <p class="section-copy">Remplis ces informations pour recevoir un bilan personnalisé.</p>
+      </div>
+
+      <form id="bmi-form" novalidate>
+        <div class="fields-grid">
+          <label class="field field-floating">
+            <input type="number" id="age" name="age" min="10" max="120" placeholder=" " required autocomplete="off">
+            <span class="field-label"><i class="fa-solid fa-cake-candles"></i> Âge</span>
+          </label>
+          <label class="field field-floating">
+            <input type="number" id="height" name="height" min="80" max="250" step="0.1" placeholder=" " required autocomplete="off">
+            <span class="field-label"><i class="fa-solid fa-ruler-vertical"></i> Taille (cm)</span>
+          </label>
+          <label class="field field-floating">
+            <input type="number" id="weight" name="weight" min="20" max="250" step="0.1" placeholder=" " required autocomplete="off">
+            <span class="field-label"><i class="fa-solid fa-weight-scale"></i> Poids (kg)</span>
+          </label>
+
+          <div class="field field-toggle">
+            <span class="field-title"><i class="fa-solid fa-venus-mars"></i> Genre</span>
+            <div class="toggle-group">
+              <label class="toggle-item">
+                <input type="radio" name="gender" value="female" checked>
+                <span class="toggle-control">Féminin</span>
+              </label>
+              <label class="toggle-item">
+                <input type="radio" name="gender" value="male">
+                <span class="toggle-control">Masculin</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="field field-toggle">
+            <span class="field-title"><i class="fa-solid fa-bullseye"></i> Objectif</span>
+            <div class="toggle-group goal-group">
+              <label class="toggle-item">
+                <input type="radio" name="goal" value="lose">
+                <span class="toggle-control">Perdre</span>
+              </label>
+              <label class="toggle-item">
+                <input type="radio" name="goal" value="maintain" checked>
+                <span class="toggle-control">Maintenir</span>
+              </label>
+              <label class="toggle-item">
+                <input type="radio" name="goal" value="gain">
+                <span class="toggle-control">Prendre</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-feedback" id="form-feedback"></div>
+
+        <button type="submit" class="primary-button" id="calculate-button">
+          <span>Voir mon bilan</span>
+          <span class="button-stripe"></span>
+        </button>
+      </form>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
